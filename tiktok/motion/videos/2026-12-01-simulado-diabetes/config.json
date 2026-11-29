@@ -1,0 +1,36 @@
+{
+ "formato": "simulado",
+ "gancho": [
+  "Você acertaria essa de",
+  "diabetes",
+  "sem olhar a resposta?"
+ ],
+ "pdf": "Aula 8 · Diabetes mellitus.pdf",
+ "pedido": "Monta um simulado desse material",
+ "queen": "17-pensando-queixo.png",
+ "legendas": [
+  "Questão no estilo da <span class=\"grad\">prova</span>",
+  "Correção na <span class=\"grad\">hora</span>",
+  "Explica o <span class=\"grad\">porquê</span>"
+ ],
+ "resposta": [
+  {
+   "t": "p",
+   "h": "Montei um <strong>simulado de 10 questões</strong> do seu material, no estilo da prova. Bora começar?"
+  }
+ ],
+ "simulado": {
+  "materia": "Diabetes mellitus",
+  "area": "Endocrinologia",
+  "enunciado": "Qual glicemia de jejum, confirmada em 2 dosagens, fecha o diagnóstico de diabetes?",
+  "opcoes": [
+   "100 mg/dL ou mais",
+   "110 mg/dL ou mais",
+   "126 mg/dL ou mais",
+   "200 mg/dL ou mais"
+  ],
+  "certa": 2,
+  "acertos": 8,
+  "porque": "Glicemia de jejum de 126 mg/dL ou mais, confirmada, fecha o diagnóstico. Entre 100 e 125 mg/dL é glicemia de jejum alterada (pré-diabetes)."
+ }
+}

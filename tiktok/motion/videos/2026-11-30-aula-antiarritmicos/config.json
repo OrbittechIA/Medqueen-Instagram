@@ -1,0 +1,80 @@
+{
+ "formato": "aula",
+ "gancho": [
+  "Prova de farmaco essa semana?",
+  "antiarrítmicos",
+  "num quadro só"
+ ],
+ "pdf": "Aula 14 · Antiarrítmicos.pdf",
+ "pedido": "Me explica esse material como uma aula pra prova",
+ "queen": "38-caneta-explicando.png",
+ "legendas": [
+  "Quadro pronto pra <span class=\"grad\">revisar</span>",
+  "Marca o que <span class=\"grad\">cai na prova</span>"
+ ],
+ "linha_destaque": 2,
+ "resposta": [
+  {
+   "t": "p",
+   "h": "Bora pra aula de <strong>antiarrítmicos</strong>, montada direto do seu material."
+  },
+  {
+   "t": "h2",
+   "h": "1. A classificação de Vaughan Williams"
+  },
+  {
+   "t": "p",
+   "h": "Os antiarrítmicos são divididos em 4 classes, conforme o canal ou receptor que bloqueiam no coração."
+  },
+  {
+   "t": "h3",
+   "h": "Classe, mecanismo e exemplo"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Classe",
+    "Mecanismo",
+    "Exemplo"
+   ],
+   "rows": [
+    [
+     "Classe I",
+     "Bloqueia canais de sódio",
+     "Lidocaína"
+    ],
+    [
+     "Classe II",
+     "Bloqueia receptores beta",
+     "Metoprolol"
+    ],
+    [
+     "Classe III",
+     "Bloqueia canais de potássio e prolonga a repolarização",
+     "Amiodarona"
+    ],
+    [
+     "Classe IV",
+     "Bloqueia canais de cálcio",
+     "Verapamil"
+    ]
+   ]
+  },
+  {
+   "t": "h2",
+   "h": "2. Efeitos que caem"
+  },
+  {
+   "t": "call",
+   "lines": [
+    "<strong>O que cai na prova</strong>",
+    "Amiodarona pode alterar a tireoide e causar fibrose pulmonar.",
+    "Verapamil e diltiazem são os bloqueadores de cálcio da classe IV."
+   ]
+  },
+  {
+   "t": "p",
+   "h": "Quer que eu transforme isso em flashcards?"
+  }
+ ]
+}

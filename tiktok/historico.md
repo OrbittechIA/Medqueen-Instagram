@@ -44,3 +44,17 @@
 - Ganchos sem POV (teste): coronárias "Meu PDF de / artérias coronárias / virou flashcard", anticoagulantes "Prova de farmaco amanhã? / anticoagulantes / num quadro só", AVC "Tem prova de / AVC / essa semana? Salva", asma "Você acertaria essa de / asma / sem olhar a resposta?".
 - Conteúdo médico conferido pela web (StatPearls/NCBI, MSD Manuals), porque o Chrome não estava disponível nesta rodada.
 - Memes 15:13: aguardando os 2 memes do Matheus.
+
+## Números da semana 4 (23 a 29/11), medidos no domingo 29/11
+- Motions: aula anticoagulantes 94 (melhor da semana), simulado tireoide 91, aula antibióticos 83, flashcards coronárias 70, prova AVC 66, flashcards hipófise 44 (simulado asma sai hoje 19:43). Fechamento da semana 3: simulado manguito 93, carrossel ninguém me contou 89.
+- Carrosséis: nenhum na semana (Kairogen sem crédito). É a maior perda: carrossel foi o que mais cresceu na semana 3 (486 no melhor).
+- Memes: nenhum na semana; domingo 29/11 15:13 sem meme agendado, nada pra trocar.
+- Ganchos sem POV não ganharam nem perderam de forma clara (anticoagulantes 94 sem POV x tireoide 91 com POV). Zero comentários de novo.
+- Decisão: motion repete aula de farmaco com tabela (2 na semana) e simulado (2 na semana, um com POV e um sem); flashcards fica com 2 (um com gancho novo); "o que cai na prova" só 1, com gancho novo.
+
+## Semana 5 (30/11 a 06/12/2026)
+- Carrosséis 11:43: NÃO produzidos. Kairogen com 0 crédito (precisa de uns 74). Avisado o Matheus. Os textos e prompts da semana 23/11 (carrossel/2026-11-23/LEIA-ME-chatgpt.md) seguem prontos.
+- Motions 19:43 (4 formatos, 3 variações): seg aula antiarrítmicos · ter simulado diabetes · qua flashcards lobos cerebrais · qui aula AINEs · sex simulado hepatites · sáb o que cai na prova meningite · dom flashcards reflexos tendíneos.
+- Ganchos: antiarrítmicos "Prova de farmaco essa semana? / antiarrítmicos / num quadro só", diabetes "Você acertaria essa de / diabetes / sem olhar a resposta?", lobos "Neuroanatomia sem sofrer: / lobos cerebrais / em flashcards", AINEs "Cai em toda prova de farmaco: / anti-inflamatórios / num quadro só", hepatites com POV, meningite "Antes da prova de / meningite / salva isso", reflexos com POV.
+- Conteúdo médico conferido pela web (StatPearls/NCBI, MSD Manuals, CDC, diretriz SBD), porque o Chrome não estava disponível nesta rodada.
+- Memes 15:13: aguardando os 2 memes do Matheus.

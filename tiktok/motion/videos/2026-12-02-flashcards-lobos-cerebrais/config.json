@@ -1,0 +1,28 @@
+{
+ "formato": "flashcards",
+ "gancho": [
+  "Neuroanatomia sem sofrer:",
+  "lobos cerebrais",
+  "em flashcards"
+ ],
+ "pdf": "Aula 4 · Telencéfalo.pdf",
+ "pedido": "Cria flashcards dos lobos cerebrais",
+ "queen": "18-pensando-tempora.png",
+ "flashcards": {
+  "total": 20,
+  "cards": [
+   [
+    "Em qual lobo fica a área de Broca, ligada à produção da fala?",
+    "Lobo frontal, no giro frontal inferior do hemisfério dominante."
+   ],
+   [
+    "Em qual lobo fica o córtex visual primário?",
+    "Lobo occipital."
+   ],
+   [
+    "Onde fica o córtex somatossensorial primário?",
+    "No giro pós-central, no lobo parietal."
+   ]
+  ]
+ }
+}

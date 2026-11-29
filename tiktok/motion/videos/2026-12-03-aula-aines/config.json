@@ -1,0 +1,75 @@
+{
+ "formato": "aula",
+ "gancho": [
+  "Cai em toda prova de farmaco:",
+  "anti-inflamatórios",
+  "num quadro só"
+ ],
+ "pdf": "Aula 15 · AINEs.pdf",
+ "pedido": "Me explica esse material como uma aula pra prova",
+ "queen": "34-prancheta-escrevendo.png",
+ "legendas": [
+  "Quadro pronto pra <span class=\"grad\">revisar</span>",
+  "Marca o que <span class=\"grad\">cai na prova</span>"
+ ],
+ "linha_destaque": 1,
+ "resposta": [
+  {
+   "t": "p",
+   "h": "Bora pra aula de <strong>anti-inflamatórios não esteroides</strong>, montada direto do seu material."
+  },
+  {
+   "t": "h2",
+   "h": "1. Tudo gira em torno da COX"
+  },
+  {
+   "t": "p",
+   "h": "Os AINEs inibem a ciclo-oxigenase (COX) e reduzem a produção de prostaglandinas. A diferença está em qual COX cada um bloqueia."
+  },
+  {
+   "t": "h3",
+   "h": "Classe, mecanismo e exemplo"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Classe",
+    "Mecanismo",
+    "Exemplo"
+   ],
+   "rows": [
+    [
+     "Não seletivos",
+     "Inibem COX-1 e COX-2 de forma reversível",
+     "Ibuprofeno"
+    ],
+    [
+     "Ácido acetilsalicílico",
+     "Inibe a COX de forma irreversível",
+     "AAS"
+    ],
+    [
+     "Seletivos da COX-2",
+     "Inibem principalmente a COX-2",
+     "Celecoxibe"
+    ]
+   ]
+  },
+  {
+   "t": "h2",
+   "h": "2. Efeitos que caem"
+  },
+  {
+   "t": "call",
+   "lines": [
+    "<strong>O que cai na prova</strong>",
+    "Inibir a COX-1 tira a proteção da mucosa do estômago: risco de úlcera.",
+    "AAS em dose baixa é antiagregante: bloqueia o tromboxano A2 da plaqueta."
+   ]
+  },
+  {
+   "t": "p",
+   "h": "Quer que eu transforme isso em flashcards?"
+  }
+ ]
+}

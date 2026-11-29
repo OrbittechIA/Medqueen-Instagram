@@ -34,3 +34,10 @@ Atenção: eletronica_05 faz fade até o silêncio entre 16,3 s e 17,5 s (recome
 | 27/11 | prova AVC | biblioteca/051_ambiente_tech_calma_67s | calma, a partir de 2 s |
 | 28/11 | flashcards hormônios da hipófise | biblioteca/024_eletronica_media_53s | drop achado pelo mix.py, música a partir de 6,0 s |
 | 29/11 | simulado asma | biblioteca/047_ambiente_tech_calma_158s | calma, a partir de 10 s |
+| 30/11 | aula antiarrítmicos | memes/Eletrônica/eletronica_05 | calma, a partir de 17,7 s (depois do silêncio) |
+| 01/12 | simulado diabetes | biblioteca/029_trap_media_53s | drop achado pelo mix.py, música a partir de 9,1 s |
+| 02/12 | flashcards lobos cerebrais | biblioteca/023_eletronica_media_54s | drop (15,74 s) no surgimento dos flashcards |
+| 03/12 | aula AINEs | memes/Eletrônica/eletronica_01 | drop (146,74 s) no zoom da tabela, trecho diferente do de 23/11 |
+| 04/12 | simulado hepatites | biblioteca/059_synthwave_media_63s | drop achado pelo mix.py, do início |
+| 05/12 | prova meningite | biblioteca/048_ambiente_tech_calma_60s | calma, a partir de 20 s (trecho diferente do de 21/11) |
+| 06/12 | flashcards reflexos tendíneos | memes/Eletrônica/eletronica_02 | drop (9,1 s) no surgimento dos flashcards |

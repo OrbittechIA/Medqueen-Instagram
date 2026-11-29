@@ -1,0 +1,28 @@
+{
+ "formato": "flashcards",
+ "gancho": [
+  "POV: joguei o PDF de",
+  "reflexos tendíneos",
+  "na IA"
+ ],
+ "pdf": "Aula 9 · Exame neurológico.pdf",
+ "pedido": "Cria flashcards dos reflexos tendíneos",
+ "queen": "39-contando-tres-dedos.png",
+ "flashcards": {
+  "total": 16,
+  "cards": [
+   [
+    "Qual raiz o reflexo aquileu testa?",
+    "S1 (S1 e S2)."
+   ],
+   [
+    "E o reflexo patelar?",
+    "L3 e L4."
+   ],
+   [
+    "E o reflexo bicipital?",
+    "C5 e C6."
+   ]
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "formato": "prova",
+ "gancho": [
+  "Antes da prova de",
+  "meningite",
+  "salva isso"
+ ],
+ "pdf": "Aula 12 · Meningites.pdf",
+ "pedido": "O que mais cai na prova desse material?",
+ "queen": "40-dedo-levantado-dica.png",
+ "legendas": [
+  "Marca o que <span class=\"grad\">cai na prova</span>"
+ ],
+ "resposta": [
+  {
+   "t": "p",
+   "h": "Separei do seu material o que mais aparece em prova de <strong>meningite</strong>:"
+  },
+  {
+   "t": "call",
+   "lines": [
+    "<strong>O que cai na prova</strong>",
+    "Tríade clássica: febre, rigidez de nuca e alteração do nível de consciência.",
+    "Kernig e Brudzinski são sinais de irritação meníngea.",
+    "Na bacteriana, o líquor tem neutrófilos, glicose baixa e proteína alta."
+   ]
+  },
+  {
+   "t": "p",
+   "h": "Quer que eu crie flashcards só desses pontos?"
+  }
+ ]
+}

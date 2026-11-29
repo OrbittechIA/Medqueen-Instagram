@@ -1,0 +1,36 @@
+{
+ "formato": "simulado",
+ "gancho": [
+  "POV: a IA montou um",
+  "simulado de hepatites",
+  "com o meu PDF"
+ ],
+ "pdf": "Aula 11 · Hepatites virais.pdf",
+ "pedido": "Monta um simulado desse material",
+ "queen": "45-lupa.png",
+ "legendas": [
+  "Questão no estilo da <span class=\"grad\">prova</span>",
+  "Correção na <span class=\"grad\">hora</span>",
+  "Explica o <span class=\"grad\">porquê</span>"
+ ],
+ "resposta": [
+  {
+   "t": "p",
+   "h": "Montei um <strong>simulado de 10 questões</strong> do seu material, no estilo da prova. Bora começar?"
+  }
+ ],
+ "simulado": {
+  "materia": "Hepatites virais",
+  "area": "Infectologia",
+  "enunciado": "Anti-HBs positivo, com HBsAg e anti-HBc negativos, indica o quê?",
+  "opcoes": [
+   "Vacinação contra hepatite B",
+   "Hepatite B aguda",
+   "Hepatite B crônica",
+   "Hepatite B curada após infecção"
+  ],
+  "certa": 0,
+  "acertos": 9,
+  "porque": "Anti-HBs é o anticorpo que protege. Com anti-HBc negativo, a pessoa nunca teve contato com o vírus: a imunidade veio da vacina."
+ }
+}
