@@ -32,7 +32,7 @@ def acha(img, box):
     best = None
     for i in range(1, n):
         x, y, w, h, a = st[i]
-        if h > w * 1.4 and a > 0.01 * img.shape[0] * img.shape[1] and a > 0.75 * w * h:
+        if h > w * 1.4 and a > 0.01 * img.shape[0] * img.shape[1] and a > 0.7 * w * h:
             if best is None or a > st[best][4]:
                 best = i
     assert best is not None, "não achei a tela branca"
