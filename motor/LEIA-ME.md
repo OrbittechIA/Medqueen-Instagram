@@ -1,5 +1,7 @@
 # Motor do Instagram da MedQueen IA (@medqueen.ia)
 
+> **01/12/2026 (Matheus: "tá repetindo muito, cria inteligência de variações"). MOTOR DE VARIAÇÃO OBRIGATÓRIO a partir da semana de 07/12.** Antes de gerar qualquer arte, a pauta vira um CSV (`motor/posts/semana_AAAA_MM_DD.csv`, modelo: `semana_2026_12_07.csv`) com pilar, layout, gancho, série, pose da Queen e tipo de story, e tem que passar no `python3 motor/variacao/checar_variacao.py <csv>` (saída "OK"). Regras e catálogo (16 layouts de capa, 9 tipos de gancho, séries, ângulos de venda, 9 tipos de story) em `motor/variacao/VARIACAO.md`. Resumo: 7 feeds = 3 VENDA (2 motions + 1 carrossel vendendo) + 2 ESTUDO + 1 CALENDARIO (prova da semana, notícia com fonte) + 1 MARCA (meme/humor); o layout "título + 3 cards com ícone" no máximo 1 vez por semana; nada de tema repetido em 28 dias (`motor/variacao/registro.csv`, acrescentar as linhas da semana depois de agendar); sem CTA de comentário. No prompt do Best Content colar o texto do layout escolhido, senão ele volta pro padrão dele. A semana de 07/12 já está pautada (`posts/semana_2026_12_07.md`).
+>
 > **27/11/2026 (Matheus): VÍDEO E MOTION NUNCA MAIS PELO BEST CONTENT.** Fica proibido gerar vídeo ou motion no gerador de vídeo do Best Content (gasta muito crédito). O padrão visual dos vídeos deles é referência, não ferramenta. Vídeo agora é assim:
 > 1. O Claude gera o conteúdo do produto no **HyperFrames** (telas do app em código, dentro de aparelho, motor em `motor/motion/` e `tiktok/motion/motor/`).
 > 2. Entrega ao Matheus o material do HyperFrames (clipes e PNGs) **mais um roteiro de edição** (gancho, ordem das cenas com tempo, zooms, legendas de destaque, efeitos, música da biblioteca, card final, capa).
@@ -92,6 +94,8 @@ Stories: todo dia o story das 21:20 anuncia o post novo do feed (`imagem('saida/
 ## 4. Pauta
 
 **Antes de tudo, veja se a semana já está pronta:** desde 03/11/2026, olhar o **Calendário do Best Content** (quantos "Agendado" na semana alvo). Referência antiga: `list-posts-tool` com `channels=["01a03943-aa85-72df-bb05-0dc788a5e9d9"]` e `status=scheduled` (o resultado é grande: salvar em arquivo e ler com `jq`). Se já houver 30 agendados (7 feed + 2 reels em vídeo + 21 stories) entre segunda 00:00 e domingo 23:59 da semana alvo, não produza nada: só meça (seção 8), atualize o histórico e avise. Se tiver alguns, produza só os horários que faltam.
+
+**Desde 01/12/2026 a divisão de linhas, os layouts e os ganchos saem do motor de variação (`motor/variacao/VARIACAO.md` + `checar_variacao.py`); o parágrafo abaixo fica como histórico.**
 
 Linhas (proporção inicial, hipótese a ajustar com as métricas): Estudo ~40% · Notícia de medicina ~25% · Novidade de IA ~15% · Produto ~15% · Marca ~5%. Com 7 feeds por semana (desde 09/11), a regra prática é: **2 motions de Produto (seg e sex) + 5 carrosséis: 3 Estudo + 1 Notícia ou IA + 1 Marca**. Notícia e marca também vão em carrossel (post único acabou em 09/11).
 
@@ -233,7 +237,7 @@ Tudo pelo Chrome principal (ferramentas claude-in-chrome). Nunca digitar senha. 
 ## 9. Avisar o Matheus
 
 Mensagem curta (ferramenta SendUserMessage), em português, sem travessão, com:
-- os 7 temas do feed (2 motions + 5 carrosséis) e o Reel de questão, com dia;
+- os 7 temas do feed (2 motions + 5 carrosséis) e o Reel de questão, com dia, pilar e layout de cada um (pra ele ver que variou);
 - o link da folha de revisão: `https://github.com/OrbittechIA/Medqueen-Instagram/blob/main/revisao/AAAA-MM-DD.jpg`;
 - os números da semana anterior em 3 linhas (melhor post, pior post, alcance total) ou "ainda sem número";
 - qualquer coisa que travou e o que ele precisa fazer (só se precisar).
