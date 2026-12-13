@@ -1,0 +1,28 @@
+{
+ "formato": "flashcards",
+ "gancho": [
+  "Cai na prova e no plantão:",
+  "escala de Glasgow",
+  "em flashcards"
+ ],
+ "pdf": "Aula 5 · Rebaixamento de consciência.pdf",
+ "pedido": "Cria flashcards da escala de Glasgow",
+ "queen": "39-contando-tres-dedos.png",
+ "flashcards": {
+  "total": 14,
+  "cards": [
+   [
+    "Quanto vale cada parte da escala de Glasgow?",
+    "Ocular 4, verbal 5 e motora 6."
+   ],
+   [
+    "Qual o menor e o maior total?",
+    "De 3 a 15."
+   ],
+   [
+    "Glasgow de quanto indica proteger a via aérea?",
+    "8 ou menos: intubação."
+   ]
+  ]
+ }
+}

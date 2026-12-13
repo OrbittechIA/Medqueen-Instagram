@@ -1,0 +1,75 @@
+{
+ "formato": "aula",
+ "gancho": [
+  "Cai em toda prova de cardio:",
+  "infarto",
+  "num quadro só"
+ ],
+ "pdf": "Aula 11 · Síndrome coronariana aguda.pdf",
+ "pedido": "Me explica esse material como uma aula pra prova",
+ "queen": "35-estetoscopio.png",
+ "legendas": [
+  "Quadro pronto pra <span class=\"grad\">revisar</span>",
+  "Marca o que <span class=\"grad\">cai na prova</span>"
+ ],
+ "linha_destaque": 1,
+ "resposta": [
+  {
+   "t": "p",
+   "h": "Bora pra aula de <strong>síndrome coronariana aguda</strong>, montada direto do seu material."
+  },
+  {
+   "t": "h2",
+   "h": "1. ECG e troponina separam tudo"
+  },
+  {
+   "t": "p",
+   "h": "A dor torácica é parecida nos três quadros. Quem diferencia é o eletrocardiograma e a troponina."
+  },
+  {
+   "t": "h3",
+   "h": "Tipo, ECG e troponina"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Tipo",
+    "ECG",
+    "Troponina"
+   ],
+   "rows": [
+    [
+     "Angina instável",
+     "Sem supra de ST",
+     "Normal"
+    ],
+    [
+     "IAM sem supra",
+     "Sem supra de ST",
+     "Elevada"
+    ],
+    [
+     "IAM com supra",
+     "Supra de ST",
+     "Elevada"
+    ]
+   ]
+  },
+  {
+   "t": "h2",
+   "h": "2. Conduta que cai"
+  },
+  {
+   "t": "call",
+   "lines": [
+    "<strong>O que cai na prova</strong>",
+    "A troponina é o que separa angina instável de IAM sem supra.",
+    "IAM com supra pede reperfusão já: angioplastia primária ou fibrinolítico."
+   ]
+  },
+  {
+   "t": "p",
+   "h": "Quer que eu transforme isso em flashcards?"
+  }
+ ]
+}

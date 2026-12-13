@@ -1,0 +1,71 @@
+{
+ "formato": "aula",
+ "gancho": [
+  "Prova de farmaco essa semana?",
+  "antídotos",
+  "num quadro só"
+ ],
+ "pdf": "Aula 18 · Toxicologia.pdf",
+ "pedido": "Me explica esse material como uma aula pra prova",
+ "queen": "38-caneta-explicando.png",
+ "legendas": [
+  "Quadro pronto pra <span class=\"grad\">revisar</span>",
+  "Marca o que <span class=\"grad\">cai na prova</span>"
+ ],
+ "linha_destaque": 1,
+ "resposta": [
+  {
+   "t": "p",
+   "h": "Bora pra aula de <strong>antídotos</strong>, montada direto do seu material."
+  },
+  {
+   "t": "h2",
+   "h": "1. Cada intoxicação tem o seu"
+  },
+  {
+   "t": "p",
+   "h": "Na prova, a banca dá o caso e quer o antídoto certo. Estes são os que mais aparecem."
+  },
+  {
+   "t": "h3",
+   "h": "Intoxicação e antídoto"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Intoxicação",
+    "Antídoto"
+   ],
+   "rows": [
+    [
+     "Paracetamol",
+     "N-acetilcisteína"
+    ],
+    [
+     "Opioides",
+     "Naloxona"
+    ],
+    [
+     "Benzodiazepínicos",
+     "Flumazenil"
+    ]
+   ]
+  },
+  {
+   "t": "h2",
+   "h": "2. Os anticoagulantes também caem"
+  },
+  {
+   "t": "call",
+   "lines": [
+    "<strong>O que cai na prova</strong>",
+    "Heparina se reverte com protamina.",
+    "Varfarina se reverte com vitamina K."
+   ]
+  },
+  {
+   "t": "p",
+   "h": "Quer que eu transforme isso em flashcards?"
+  }
+ ]
+}

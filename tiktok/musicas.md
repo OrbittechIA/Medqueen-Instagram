@@ -41,3 +41,10 @@ Atenção: eletronica_05 faz fade até o silêncio entre 16,3 s e 17,5 s (recome
 | 04/12 | simulado hepatites | biblioteca/059_synthwave_media_63s | drop achado pelo mix.py, do início |
 | 05/12 | prova meningite | biblioteca/048_ambiente_tech_calma_60s | calma, a partir de 20 s (trecho diferente do de 21/11) |
 | 06/12 | flashcards reflexos tendíneos | memes/Eletrônica/eletronica_02 | drop (9,1 s) no surgimento dos flashcards |
+| 14/12 | simulado anafilaxia | biblioteca/050_ambiente_tech_media_60s | drop (18,24 s) no simulado |
+| 15/12 | aula infarto (SCA) | biblioteca/060_synthwave_media_51s | drop achado pelo mix.py, música a partir de 24,9 s |
+| 16/12 | flashcards tipos de choque | biblioteca/024_eletronica_media_53s | drop achado pelo mix.py, música a partir de 6,2 s |
+| 17/12 | simulado parada cardíaca | biblioteca/049_ambiente_tech_calma_79s | calma, a partir de 2 s |
+| 18/12 | prova sepse | biblioteca/051_ambiente_tech_calma_67s | calma, a partir de 2 s |
+| 19/12 | aula antídotos | memes/Eletrônica/eletronica_05 | calma, a partir de 17,7 s (depois do silêncio) |
+| 20/12 | flashcards escala de Glasgow | biblioteca/053_rock_indie_media_64s | drop achado pelo mix.py, do início |

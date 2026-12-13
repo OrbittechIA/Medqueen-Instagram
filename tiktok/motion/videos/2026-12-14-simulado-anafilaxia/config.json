@@ -1,0 +1,36 @@
+{
+ "formato": "simulado",
+ "gancho": [
+  "Paciente em",
+  "anafilaxia:",
+  "qual a 1ª conduta?"
+ ],
+ "pdf": "Aula 6 · Emergências alérgicas.pdf",
+ "pedido": "Monta um simulado desse material",
+ "queen": "45-lupa.png",
+ "legendas": [
+  "Caso clínico no estilo da <span class=\"grad\">prova</span>",
+  "Correção na <span class=\"grad\">hora</span>",
+  "Explica o <span class=\"grad\">porquê</span>"
+ ],
+ "resposta": [
+  {
+   "t": "p",
+   "h": "Montei um <strong>simulado de 10 questões</strong> do seu material, no estilo da prova. Bora começar?"
+  }
+ ],
+ "simulado": {
+  "materia": "Anafilaxia",
+  "area": "Emergência",
+  "enunciado": "Paciente com urticária, chiado e pressão caindo minutos depois de comer camarão. Qual a primeira conduta?",
+  "opcoes": [
+   "Anti-histamínico na veia",
+   "Corticoide na veia",
+   "Adrenalina IM na coxa",
+   "Só observar e monitorar"
+  ],
+  "certa": 2,
+  "acertos": 7,
+  "porque": "Adrenalina intramuscular no vasto lateral da coxa é a primeira conduta na anafilaxia. Anti-histamínico e corticoide são adjuvantes e não substituem a adrenalina."
+ }
+}

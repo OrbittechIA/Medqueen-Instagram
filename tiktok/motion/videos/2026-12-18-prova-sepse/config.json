@@ -1,0 +1,33 @@
+{
+ "formato": "prova",
+ "gancho": [
+  "Antes do plantão e da prova de",
+  "sepse",
+  "salva isso"
+ ],
+ "pdf": "Aula 7 · Sepse e choque séptico.pdf",
+ "pedido": "O que mais cai na prova desse material?",
+ "queen": "40-dedo-levantado-dica.png",
+ "legendas": [
+  "Marca o que <span class=\"grad\">cai na prova</span>"
+ ],
+ "resposta": [
+  {
+   "t": "p",
+   "h": "Separei do seu material o que mais aparece em prova de <strong>sepse</strong>:"
+  },
+  {
+   "t": "call",
+   "lines": [
+    "<strong>O que cai na prova</strong>",
+    "qSOFA: frequência respiratória de 22 ou mais, PAS de 100 ou menos e alteração mental.",
+    "Choque séptico: precisa de vasopressor pra PAM de 65 e lactato acima de 2 mesmo com volume.",
+    "Antibiótico de amplo espectro na primeira hora."
+   ]
+  },
+  {
+   "t": "p",
+   "h": "Quer que eu crie flashcards só desses pontos?"
+  }
+ ]
+}

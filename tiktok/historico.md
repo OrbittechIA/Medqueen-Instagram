@@ -58,3 +58,17 @@
 - Ganchos: antiarrítmicos "Prova de farmaco essa semana? / antiarrítmicos / num quadro só", diabetes "Você acertaria essa de / diabetes / sem olhar a resposta?", lobos "Neuroanatomia sem sofrer: / lobos cerebrais / em flashcards", AINEs "Cai em toda prova de farmaco: / anti-inflamatórios / num quadro só", hepatites com POV, meningite "Antes da prova de / meningite / salva isso", reflexos com POV.
 - Conteúdo médico conferido pela web (StatPearls/NCBI, MSD Manuals, CDC, diretriz SBD), porque o Chrome não estava disponível nesta rodada.
 - Memes 15:13: aguardando os 2 memes do Matheus.
+
+## Números da semana 5 (30/11 a 06/12) e da semana 6 (07 a 13/12), medidos no domingo 13/12
+- Carrosséis da semana 5 (fotos Runway): ninguém te conta fisiologia 450, 3 jeitos coronárias 448, 3 jeitos anticoagulantes 434, erros do 3º período 392, PDF 200 páginas 152, checklist do fim de semana 125, o que eu faria diferente 51. Carrossel segue sendo o que mais rende da grade (média perto de 290).
+- Motions da semana 5: aula antiarrítmicos 90, prova meningite 83, simulado diabetes 80, flashcards reflexos 73, simulado hepatites 71, aula AINEs 71, flashcards lobos 58. Motion caiu de novo (média perto de 75) e nenhum formato se destacou.
+- Semana 6 (07 a 13/12): esta tarefa não montou a grade (nem carrossel nem motion agendados; não há registro da rodada de 06/12). No ar só os 5 vídeos de OSCE com a Cláudia às 21:07 (feitos fora desta tarefa): anafilaxia 620, dor no peito 453, abdome agudo Revalida 434, pressão alta 148, trauma de tórax 95. Os 3 melhores bateram todos os posts da grade.
+- Memes: nenhum. Domingo 13/12 15:13 sem meme agendado, nada pra trocar.
+- Zero comentários de novo em tudo.
+- Decisão: motion puxa o assunto que ganhou nos vídeos de OSCE (emergência e conduta, "qual a 1ª conduta?") em toda a semana, mantendo os 4 formatos; carrossel repete "3 jeitos de decorar X" e "ninguém te conta da prova de X" assim que houver crédito.
+
+## Semana 7 (14 a 20/12/2026)
+- Carrosséis 11:43: NÃO produzidos. Kairogen com 0 crédito (precisa de uns 74). Runway não foi usada sem ordem do Matheus (a decisão de 05/11 tirou a Runway da geração; na semana 5 foi exceção pedida por ele).
+- Motions 19:43 (4 formatos, 3 variações), tudo emergência: seg simulado anafilaxia · ter aula infarto (SCA) · qua flashcards tipos de choque · qui simulado parada cardíaca (RCP) · sex o que cai na prova sepse · sáb aula antídotos · dom flashcards escala de Glasgow.
+- Conteúdo médico conferido pela web (StatPearls/NCBI, MSD Manuals, AAFP, AHA, Sepsis-3), porque o Chrome não estava disponível nesta rodada.
+- Memes 15:13: aguardando os 2 memes do Matheus.

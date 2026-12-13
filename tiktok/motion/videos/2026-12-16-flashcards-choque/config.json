@@ -1,0 +1,28 @@
+{
+ "formato": "flashcards",
+ "gancho": [
+  "POV: joguei o PDF de",
+  "tipos de choque",
+  "na IA"
+ ],
+ "pdf": "Aula 4 · Choque.pdf",
+ "pedido": "Cria flashcards dos tipos de choque",
+ "queen": "36-flashcards-leque.png",
+ "flashcards": {
+  "total": 18,
+  "cards": [
+   [
+    "Choque hipovolêmico: qual a causa?",
+    "Perda de volume: hemorragia ou desidratação."
+   ],
+   [
+    "E o choque cardiogênico?",
+    "Falha da bomba: o coração não ejeta, como no IAM extenso."
+   ],
+   [
+    "Choque séptico é de qual tipo?",
+    "Distributivo: vasodilatação."
+   ]
+  ]
+ }
+}

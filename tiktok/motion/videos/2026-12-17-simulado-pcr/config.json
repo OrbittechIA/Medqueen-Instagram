@@ -1,0 +1,36 @@
+{
+ "formato": "simulado",
+ "gancho": [
+  "Você acertaria essa de",
+  "parada cardíaca",
+  "sem olhar a resposta?"
+ ],
+ "pdf": "Aula 2 · Suporte básico de vida.pdf",
+ "pedido": "Monta um simulado desse material",
+ "queen": "18-pensando-tempora.png",
+ "legendas": [
+  "Questão no estilo da <span class=\"grad\">prova</span>",
+  "Correção na <span class=\"grad\">hora</span>",
+  "Explica o <span class=\"grad\">porquê</span>"
+ ],
+ "resposta": [
+  {
+   "t": "p",
+   "h": "Montei um <strong>simulado de 10 questões</strong> do seu material, no estilo da prova. Bora começar?"
+  }
+ ],
+ "simulado": {
+  "materia": "Parada cardiorrespiratória",
+  "area": "Emergência",
+  "enunciado": "Na RCP do adulto, qual a frequência certa das compressões torácicas?",
+  "opcoes": [
+   "60 a 80 por minuto",
+   "80 a 100 por minuto",
+   "100 a 120 por minuto",
+   "120 a 140 por minuto"
+  ],
+  "certa": 2,
+  "acertos": 8,
+  "porque": "De 100 a 120 compressões por minuto, com 5 a 6 cm de profundidade no adulto e retorno total do tórax entre uma e outra."
+ }
+}
